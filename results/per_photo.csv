@@ -1,0 +1,101 @@
+seed,desk,shadow,finger,original,ours
+8000,wood,True,False,correct,correct
+8001,wood,False,False,not found,correct
+8002,cluttered,True,False,not found,correct
+8003,plain_dark,False,False,not found,correct
+8004,wood,True,False,not found,correct
+8005,cluttered,True,False,not found,correct
+8006,plain_dark,False,False,correct,correct
+8007,light_low_contrast,False,False,not found,correct
+8008,plain_dark,False,False,not found,correct
+8009,plain_dark,False,True,correct,correct
+8010,light_low_contrast,True,False,not found,correct
+8011,cluttered,False,False,not found,correct
+8012,light_low_contrast,True,True,not found,not found
+8013,cluttered,False,False,correct,correct
+8014,plain_dark,False,False,correct,correct
+8015,light_low_contrast,True,False,not found,correct
+8016,wood,True,False,not found,correct
+8017,cluttered,False,False,correct,not found
+8018,plain_dark,False,True,not found,not found
+8019,light_low_contrast,False,False,not found,correct
+8020,cluttered,False,False,correct,correct
+8021,plain_dark,True,False,correct,correct
+8022,light_low_contrast,True,False,not found,correct
+8023,cluttered,True,False,not found,not found
+8024,wood,False,False,correct,correct
+8025,wood,True,False,not found,correct
+8026,wood,True,False,not found,correct
+8027,wood,False,True,not found,not found
+8028,wood,True,False,not found,correct
+8029,wood,False,False,not found,correct
+8030,plain_dark,True,False,not found,correct
+8031,wood,False,False,not found,correct
+8032,cluttered,True,False,not found,not found
+8033,light_low_contrast,False,True,not found,not found
+8034,cluttered,False,False,not found,not found
+8035,wood,False,False,not found,correct
+8036,light_low_contrast,False,False,not found,not found
+8037,wood,True,False,not found,correct
+8038,cluttered,True,False,wrong crop,not found
+8039,light_low_contrast,False,False,not found,not found
+8040,plain_dark,True,False,correct,correct
+8041,light_low_contrast,False,True,not found,correct
+8042,wood,True,False,correct,correct
+8043,wood,False,False,correct,correct
+8044,cluttered,False,False,not found,correct
+8045,wood,False,False,correct,correct
+8046,plain_dark,True,False,correct,correct
+8047,wood,False,False,not found,correct
+8048,plain_dark,True,False,correct,correct
+8049,plain_dark,False,False,wrong crop,correct
+8050,wood,False,False,wrong crop,correct
+8051,wood,True,False,wrong crop,correct
+8052,cluttered,False,False,not found,correct
+8053,plain_dark,False,False,correct,correct
+8054,wood,False,False,not found,correct
+8055,cluttered,False,False,wrong crop,not found
+8056,cluttered,False,False,correct,correct
+8057,wood,False,False,correct,correct
+8058,cluttered,True,False,correct,not found
+8059,cluttered,False,True,wrong crop,not found
+8060,wood,True,False,not found,correct
+8061,cluttered,False,False,wrong crop,not found
+8062,wood,False,True,wrong crop,correct
+8063,cluttered,False,True,wrong crop,not found
+8064,plain_dark,True,True,wrong crop,correct
+8065,cluttered,False,False,correct,correct
+8066,wood,True,False,not found,correct
+8067,light_low_contrast,False,False,not found,correct
+8068,light_low_contrast,False,True,not found,correct
+8069,light_low_contrast,False,True,not found,not found
+8070,wood,False,True,not found,correct
+8071,wood,True,False,correct,correct
+8072,cluttered,True,False,not found,not found
+8073,wood,False,False,not found,correct
+8074,plain_dark,True,False,correct,correct
+8075,light_low_contrast,False,True,not found,not found
+8076,plain_dark,True,False,correct,correct
+8077,plain_dark,True,False,correct,correct
+8078,light_low_contrast,False,False,not found,correct
+8079,cluttered,False,True,not found,not found
+8080,cluttered,False,False,not found,correct
+8081,light_low_contrast,False,False,not found,correct
+8082,wood,False,False,correct,correct
+8083,light_low_contrast,True,False,not found,correct
+8084,wood,False,True,not found,not found
+8085,cluttered,True,True,not found,not found
+8086,cluttered,False,False,wrong crop,correct
+8087,plain_dark,False,True,correct,correct
+8088,plain_dark,False,False,correct,correct
+8089,cluttered,False,True,not found,not found
+8090,cluttered,True,False,not found,not found
+8091,plain_dark,False,False,correct,correct
+8092,wood,True,False,correct,correct
+8093,cluttered,True,False,correct,correct
+8094,wood,False,False,correct,correct
+8095,cluttered,False,False,not found,not found
+8096,light_low_contrast,True,False,not found,correct
+8097,wood,False,True,not found,not found
+8098,cluttered,True,False,correct,correct
+8099,wood,False,True,correct,correct
