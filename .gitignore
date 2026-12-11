@@ -1,7 +1,0 @@
-__pycache__/
-*.pyc
-data/
-output/*
-!output/.gitkeep
-try_real_photo.bat
-upload_to_github.bat
